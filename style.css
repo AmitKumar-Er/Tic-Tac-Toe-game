@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding:0;
+}
+
+body{
+    background-image:url("backgroundimageForGame.jpg");
+    background-size:cover;
+    text-align: center;
+}
+
+nav{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+#gameName{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.heading{
+    border-radius:20%;
+    border-color: #ffd700;
+}
+h1{
+    font-size:10vmin;
+    width:60vmin;
+    color:#ffd700;
+    background-color: rgb(78, 11, 49,1);
+    border-radius:20%;
+}
+
+.gameBox{
+    height:70vmin;
+    /* background-color: rgb(50, 136, 212); */
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.game{
+    height:60vmin;
+    width:60vmin;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items: center;
+    gap:3vmin;
+}
+.box{
+    height:18vmin;
+    width:18vmin;
+    border-color: #ffd700;
+    border-radius:1rem;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size:0;
+    background-color: beige;
+    background-size: cover;
+    color:rgb(221, 18, 18);
+}
+#resetBtn{
+    background-color: #191913;
+    color: white;
+    padding:1rem;
+    font-size:1.5rem;
+    border-radius:1rem;
+    border-color: #ffd700;
+    box-shadow:0 0 1rem rgba(0, 0, 0, 0.5);
+}
+#msg{
+    font-size:7vmin;
+    color:rgb(249, 167, 3);
+}
+
+#newBtn{
+    background-color: #191913;
+    color: white;
+    padding:1rem;
+    font-size:1.5rem;
+    border-radius:1rem;
+    border-color: #ffd700;
+    box-shadow:0 0 2rem rgb(82, 70, 2);
+
+}
+
+.msgBox{
+    color:whitesmoke;
+    width:60vmin;
+    height:60vmin;
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap:5rem;
+}
+
+.hide{
+    display:none;
+}
